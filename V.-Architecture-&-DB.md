@@ -15,11 +15,16 @@
 - SQL vs NoSQL
 > \- SQL(Structured Query Language):  
 >> \#관계형 데이터베이스 관리 시스템(RDBMS)의 데이터를 관리하기 위해 설계된 특수 목적의 프로그래밍 언어  
->> \#정형화 되어있는 방식  
+>> \#정형화 되어있는 방식 #여러개의 엑셀표 같은 느낌  
+>> \#정확한 포맷이 정해져 있는 대기업의 경우 적합  
+>> ex> oracle / postgreSQL / mySQL / msSQLserver / SQLite
 
 > \- NoSQL(non SQL 또는 non relational 또는 Not only SQL):
 >> \#보다 덜 제한적인 일관성 모델을 이용하는 데이터의 저장 및 검색을 위한 매커니즘을 제공  
 >> \#특정 데이터 모델에 대해 특정 목적에 맞추어 구축되는 데이터베이스  
 >> \#현대적인 애플리케이션 구축을 위한 유연한 스키마  
+>> \#데이터를 적재하는 방식
+>> \#변화가 많은 스타트업의 경우 적합  
+>> ex> redis / mongoDB / apache HBASE / sassandra
 
 <img width="60%" src="https://user-images.githubusercontent.com/90259826/183866777-02dddb85-e8f3-4ac5-87fd-c54a18b4a869.png">
