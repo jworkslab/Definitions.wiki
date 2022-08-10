@@ -22,3 +22,4 @@
 >> \#특정 데이터 모델에 대해 특정 목적에 맞추어 구축되는 데이터베이스  
 >> \#현대적인 애플리케이션 구축을 위한 유연한 스키마  
 
+<img width="60%" src="https://user-images.githubusercontent.com/90259826/183866777-02dddb85-e8f3-4ac5-87fd-c54a18b4a869.png">
